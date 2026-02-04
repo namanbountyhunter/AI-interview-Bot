@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Interview Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1>🎉 Interview Completed</h1>
+
+    <h2>Final Score: {{ final_score }} / 100</h2>
+
+    {% if final_score >= 75 %}
+        <p>Excellent performance! You are interview ready 🚀</p>
+    {% elif final_score >= 50 %}
+        <p>Good job! Some improvement needed 👍</p>
+    {% else %}
+        <p>Keep practicing! You will improve 💪</p>
+    {% endif %}
+
+    <br>
+    <a href="/">Start New Interview</a>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,18 @@
+{
+    "python": [
+      "What is Python and why is it popular?",
+      "Explain list vs tuple in Python"
+    ],
+    "machine learning": [
+      "What is supervised learning?",
+      "Explain overfitting"
+    ],
+    "flask": [
+      "What is Flask?",
+      "Difference between Flask and Django"
+    ],
+    "sql": [
+      "What is normalization?",
+      "Difference between WHERE and HAVING"
+    ]
+  }

@@ -1,0 +1,18 @@
+[
+  {
+    "question": "What is Python?",
+    "answer": "Python is a high-level interpreted programming language known for its simplicity and readability."
+  },
+  {
+    "question": "What is a list in Python?",
+    "answer": "A list is a mutable ordered collection used to store multiple items in a single variable."
+  },
+  {
+    "question": "Difference between list and tuple?",
+    "answer": "Lists are mutable while tuples are immutable in Python."
+  },
+  {
+    "question":"what is CLI?",
+    "answer":"an interpreter."
+  }
+]
